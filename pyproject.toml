@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-machine-translation"
+version = "0.1.0"
+description = "Starter workspace for an English-to-four-languages NMT project"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+ml = [
+    "keras",
+    "tensorflow",
+]
+
+[project.scripts]
+nmt-translate = "nmt_project.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
